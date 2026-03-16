@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Coin
+  - Flag
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - OtherItems
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 359451659
+    locked: 0
+  - name: Sand
+    uniqueID: 3942536073
+    locked: 0
+  - name: Decorations
+    uniqueID: 371934999
+    locked: 0
+  - name: Trees
+    uniqueID: 2025802319
+    locked: 0
+  - name: Houses
+    uniqueID: 1337861531
+    locked: 0
+  - name: OthersItems
+    uniqueID: 1246942995
+    locked: 0
+  - name: Player
+    uniqueID: 415301889
+    locked: 0
+  - name: Enemy
+    uniqueID: 936242875
+    locked: 0
+  m_RenderingLayers:
+  - Default

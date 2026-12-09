@@ -2,48 +2,48 @@
 
 ![Menu](./menu.PNG) ![Gameplay](./gameplay.PNG) ![Lose](./lose.PNG)
 
-**Ronin’s Curse** je 2D Top-Down akční hra vytvořená v enginu Unity. Hráč se ujímá role prokletého samuraje v nekompromisním souboji s časem a hladem po přežití.
+**Ronin’s Curse** is a 2D top-down action game made in the Unity engine. The player takes on the role of a cursed samurai in a relentless fight against time and the hunger for survival.
 
 ---
 
-## ⚔️ Herní Koncept a Mechaniky
+## ⚔️ Game Concept and Mechanics
 
-* **Blood Decay (Kletba):** Samurajovi neustále ubývá životní energie (každé 3 vteřiny -1 HP). Jedinou cestou k přežití je rychlý postup hrou.
-* **Cíl mise:** Pro zlomení kletby musí hráč v aréně posbírat **20 krvavých mincí**.
-* **Persistence:** Hra plně podporuje ukládání postupu (jméno, mince, HP, pozice). Tlačítko **Pokračovat** vás vrátí do středu akce.
+* **Blood Decay (the curse):** The samurai constantly loses health (-1 HP every 3 seconds). The only way to survive is to move through the game fast.
+* **Mission goal:** To break the curse, the player must collect **20 blood coins** in the arena.
+* **Persistence:** The game fully supports saving progress (name, coins, HP, position). The **Continue** button puts you right back into the action.
 
 ---
 
-## 🎮 Ovládání
+## 🎮 Controls
 
-| Akce | Klávesa |
+| Action | Key |
 | :--- | :--- |
-| **Pohyb** | Šipky / W, A, S, D |
-| **Útok (Nůž)** | Mezerník (Space) / OnAttack |
-| **Menu / Pauza** | Escape |
-| **Feedback** | Hover efekty na tlačítkách + Zvuková odezva |
+| **Move** | Arrows / W, A, S, D |
+| **Attack (knife)** | Space / OnAttack |
+| **Menu / Pause** | Escape |
+| **Feedback** | Hover effects on buttons + sound feedback |
 
 ---
 
-## 🛠️ Použité Technologie
+## 🛠️ Technologies Used
 
-* **New Input System:** Moderní správa ovládání pro maximální responzivitu.
-* **Save Manager:** Vlastní systém ukládání dat přes `PlayerPrefs` vázaný na jméno hráče.
-* **Audio System:** Implementace zvukových efektů (bodnutí, mince, UI) a hudby na pozadí s plynulým přechodem.
-* **UI Interaktivita:** Dynamické zvětšování a barvení tlačítek při interakci (skript `ButtonHover`).
+* **New Input System:** Modern input handling for maximum responsiveness.
+* **Save Manager:** Custom data saving system via `PlayerPrefs`, tied to the player's name.
+* **Audio System:** Sound effects (stab, coin, UI) and background music with smooth transitions.
+* **UI Interactivity:** Dynamic scaling and coloring of buttons on interaction (`ButtonHover` script).
 
 ---
 
-## 📦 Ke stažení (Buildy)
+## 📦 Downloads (Builds)
 
 * **[Windows (.zip)](./RoninsCurse_Windows.zip)**
 
 ---
 
-## 📜 Licence
-Projekt je šířen pod licencí MIT. Více informací v souboru [LICENSE.txt](./LICENSE.txt).
+## 📜 License
+The project is distributed under the MIT license. More information in the [LICENSE.txt](./LICENSE.txt) file.
 
 ---
 
-## 👥 Autoři
+## 👥 Authors
 **Bob Čermák & Vít Dobrovský**
